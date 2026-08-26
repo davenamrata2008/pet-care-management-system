@@ -1,0 +1,38 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database exports and local backups
+*.sql
+*.sqlite
+*.sqlite3
+*.bak
+
+# Runtime user uploads
+/uploads/pet_images/
+
+# Dependencies and generated output
+/node_modules/
+/vendor/
+/dist/
+/build/
+/coverage/
+/.cache/
+
+# Logs and temporary files
+*.log
+/logs/
+/tmp/
+/temp/
+
+# IDE and OS files
+/.idea/
+/.vscode/
+/.vs/
+.DS_Store
+Thumbs.db
